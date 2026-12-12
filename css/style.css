@@ -1,0 +1,179 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #d4d4d8;
+    color: #18181b;
+    line-height: 1.6;
+}
+
+/* الهيدر والقائمة باستخدام Flexbox */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #27272a;
+    color: #ffffff;
+    padding: 15px 20px;
+    border-bottom: 4px solid #7f1d1d;
+}
+
+header h2 {
+    margin: 0;
+    color: #f4f4f5;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 15px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* حركة بسيطة عند مرور المؤشر على الروابط */
+nav a:hover {
+    background-color: #7f1d1d;
+    color: #ffffff;
+}
+
+main {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.hero {
+    background-color: #3f3f46;
+    color: #ffffff;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 8px;
+    border-right: 6px solid #991b1b;
+    margin-bottom: 25px;
+}
+
+/* شبكة البطاقات باستخدام CSS Grid */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background-color: #f4f4f5;
+    border: 2px solid #52525b;
+    border-radius: 8px;
+    padding: 14px;
+    text-align: center;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+/* حركة بسيطة عند تمرير المؤشر على البطاقة */
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #7f1d1d;
+}
+
+.card h3 {
+    color: #7f1d1d;
+    margin: 10px 0 6px;
+}
+
+/* صور مرنة متجاوبة */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border: 1px solid #71717a;
+}
+
+.about-img {
+    width: 320px;
+    border: 2px solid #7f1d1d;
+}
+
+/* تنسيق الجدول */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f4f4f5;
+    margin-top: 10px;
+}
+
+th,
+td {
+    border: 1px solid #52525b;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #7f1d1d;
+    color: #ffffff;
+}
+
+form {
+    background-color: #f4f4f5;
+    padding: 20px;
+    border: 2px solid #52525b;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+textarea {
+    padding: 8px;
+    border: 1px solid #52525b;
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: #ffffff;
+    color: #18181b;
+}
+
+button {
+    background-color: #7f1d1d;
+    color: #ffffff;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #991b1b;
+}
+
+footer {
+    background-color: #27272a;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+    border-top: 4px solid #7f1d1d;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
